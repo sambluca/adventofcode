@@ -1,6 +1,7 @@
 import { exercise1, exercise2 } from ".";
 import { data } from "./data";
 
+// in the actual data from AOC make sure you delete the empty trailing row at the bottom of the text
 const mockData = `123 328  51 64 
  45 64  387 23 
   6 98  215 314
