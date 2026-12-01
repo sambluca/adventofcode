@@ -1,0 +1,23 @@
+{
+  "name": "2023",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest --watch"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "typescript": "^7.0.2"
+  },
+  "devDependencies": {
+    "@babel/core": "^8.1.4",
+    "@babel/preset-env": "^8.1.4",
+    "@babel/preset-typescript": "^8.0.7",
+    "@types/jest": "^30.0.0",
+    "@types/node": "^26.6.11",
+    "babel-jest": "^30.5.2",
+    "jest": "^30.5.2"
+  }
+}
