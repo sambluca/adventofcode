@@ -1,6 +1,6 @@
 import { Arr } from "../utils";
 
-export const parse = (text: string) => text.split(/\n/).map(String);
+export const parse = (text: string) => text.split(/\n/);
 
 export const exercise = (text: string, rarity: "most" | "least") => {
   const arr = new Arr(parse(text));
